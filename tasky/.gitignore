@@ -8,3 +8,6 @@ venv/
 
 # Your personal task list (data, not code)
 tasks.json
+
+# Editor settings
+.vscode/
