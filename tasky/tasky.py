@@ -39,7 +39,7 @@ def remove_task(tasks, task_id):
 
 def format_tasks(tasks):
     if not tasks:
-        return "No tasks yet. Add one with: python tasky.py add \"Buy milk\""
+        return "Nothing to do. Enjoy your day!"
     lines = []
     for task in tasks:
         mark = "x" if task["done"] else " "
