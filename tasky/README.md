@@ -1,4 +1,4 @@
-# Tasky
+# Tasky - simple tasks from your terminal
 
 A tiny command-line to-do app, built to learn Git and GitHub.
 
