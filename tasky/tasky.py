@@ -30,6 +30,12 @@ def complete_task(tasks, task_id):
             return task
     raise ValueError(f"No task with id {task_id}")
 
+def remove_task(tasks, task_id):
+    for index, task in enumerate(tasks):
+        if task["id"] == task_id:
+            return tasks.pop(index)
+    raise ValueError(f"No task with id {task_id}")
+
 
 def format_tasks(tasks):
     if not tasks:
@@ -55,6 +61,10 @@ def main(argv=None):
         task = complete_task(tasks, int(argv[1]))
         save_tasks(tasks)
         print(f"Completed task {task['id']}: {task['title']}")
+    elif argv[0] == "remove" and len(argv) == 2:
+        task = remove_task(tasks, int(argv[1]))
+        save_tasks(tasks)
+        print(f"Removed task {task['id']}: {task['title']}")
     else:
         print("Usage: python tasky.py [list | add <title> | done <id>]")
         return 1
