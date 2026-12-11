@@ -1,0 +1,19 @@
+# Tasky
+
+A tiny command-line to-do app, built to learn Git and GitHub.
+
+## Usage
+
+```
+python tasky.py add "Learn git branching"
+python tasky.py list
+python tasky.py done 1
+```
+
+Tasks are saved in `tasks.json` in the current folder.
+
+## Running tests
+
+```
+python -m unittest -v
+```
