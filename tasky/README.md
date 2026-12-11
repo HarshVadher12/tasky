@@ -17,3 +17,6 @@ Tasks are saved in `tasks.json` in the current folder.
 ```
 python -m unittest -v
 ```
+- `add <title>`: add a new task
+- `list`: show all tasks
+- `done <id>`: mark a task as finished
