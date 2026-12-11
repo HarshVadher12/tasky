@@ -21,6 +21,11 @@ class TaskyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             tasky.complete_task([], 99)
 
+    def test_remove_task_deletes_it(self):
+        tasks = []
+        tasky.add_task(tasks, "temporary")
+        tasky.remove_task(tasks, 1)
+        self.assertEqual(tasks, [])
     def test_format_shows_checkbox(self):
         tasks = [{"id": 1, "title": "ship it", "done": True}]
         self.assertEqual(tasky.format_tasks(tasks), "[x] 1. ship it")
