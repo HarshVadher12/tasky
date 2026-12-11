@@ -20,3 +20,5 @@ python -m unittest -v
 - `add <title>`: add a new task
 - `list`: show all tasks
 - `done <id>`: mark a task as finished
+
+- `remove <id>`: delete a task
