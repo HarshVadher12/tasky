@@ -24,3 +24,5 @@ python -m unittest -v
 
 - `remove <id>`: delete a task
 
+
+Synced from my second laptop.
