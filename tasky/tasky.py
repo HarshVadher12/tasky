@@ -17,8 +17,12 @@ def save_tasks(tasks, path=DATA_FILE):
     path.write_text(json.dumps(tasks, indent=2))
 
 
+def next_id(tasks):
+    return max((task["id"] for task in tasks), default=0) + 1
+
+
 def add_task(tasks, title):
-    task = {"id": len(tasks) + 1, "title": title, "done": False}
+    task = {"id": next_id(tasks), "title": title, "done": False}
     tasks.append(task)
     return task
 
