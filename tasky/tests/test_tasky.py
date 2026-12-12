@@ -26,6 +26,14 @@ class TaskyTests(unittest.TestCase):
         tasky.add_task(tasks, "temporary")
         tasky.remove_task(tasks, 1)
         self.assertEqual(tasks, [])
+
+    def test_ids_stay_unique_after_remove(self):
+        tasks = []
+        tasky.add_task(tasks, "one")
+        tasky.add_task(tasks, "two")
+        tasky.remove_task(tasks, 1)
+        third = tasky.add_task(tasks, "three")
+        self.assertEqual(third["id"], 3)
     def test_format_shows_checkbox(self):
         tasks = [{"id": 1, "title": "ship it", "done": True}]
         self.assertEqual(tasky.format_tasks(tasks), "[x] 1. ship it")
