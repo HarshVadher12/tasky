@@ -30,3 +30,8 @@ Synced from my second laptop.
 
 Edited on github.com.
 
+## Install
+
+1. Install Python 3.
+2. Clone this repo: `git clone https://github.com/HarshVadher12/tasky.git`
+3. Run `python tasky.py list`
